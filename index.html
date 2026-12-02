@@ -97,6 +97,11 @@
         .symbol-blue-box {
             background: radial-gradient(circle at 50% 35%, #162447 0%, #0B132B 75%, #070B19 100%);
         }
+
+        .hero-symbol-blend {
+            -webkit-mask-image: radial-gradient(ellipse 78% 76% at 50% 50%, #000 62%, rgba(0,0,0,0.55) 82%, transparent 100%);
+            mask-image: radial-gradient(ellipse 78% 76% at 50% 50%, #000 62%, rgba(0,0,0,0.55) 82%, transparent 100%);
+        }
         
         .glass-card {
             position: relative;
@@ -355,21 +360,21 @@
                     </div>
                 </div>
 
-                <!-- Hero Card Direito com Fundo Azul e Logo Maior -->
+                <!-- Hero Card Direito com Fundo Azul no Símbolo -->
                 <div class="lg:col-span-5 relative animate-float-slow">
                     <div class="glass-card rounded-3xl p-8 relative shadow-2xl border border-gold/30 text-center flex flex-col items-center">
-                        <h3 class="text-2xl font-serif font-bold text-slate-100 uppercase text-gold-metallic mb-1">CELERICONT</h3>
-                        <p class="text-[11px] uppercase text-silver-metallic tracking-[0.15em] font-medium mb-4">Soluções Contábeis Inteligentes</p>
+                        <h3 class="text-3xl sm:text-4xl font-serif font-extrabold text-slate-100 uppercase text-gold-metallic tracking-wide mb-1">CELERICONT</h3>
+                        <p class="text-xs sm:text-sm uppercase text-silver-metallic tracking-[0.18em] font-semibold mb-4">Soluções Contábeis Inteligentes</p>
 
-                        <div class="w-60 h-56 sm:w-72 sm:h-64 my-2 relative flex items-center justify-center rounded-2xl overflow-hidden border border-gold/25 symbol-blue-box p-2.5">
+                        <div class="w-64 h-60 sm:w-76 sm:h-68 my-1 relative flex items-center justify-center rounded-2xl overflow-hidden border border-gold/15 bg-transparent p-1.5 hero-symbol-blend">
                             <img
                                 src="Gemini_Generated_Image_s2lbxts2lbxts2lb.jpg"
                                 alt="Logo Celericont Contabilidade e Consultoria"
                                 data-fb-idx="0"
-                                class="w-full h-full object-contain rounded-xl bg-navy-900 drop-shadow-[0_0_24px_rgba(212,175,55,0.4)]"
+                                class="w-full h-full object-contain rounded-xl bg-transparent drop-shadow-[0_0_20px_rgba(212,175,55,0.35)]"
                                 onerror="var fallbacks=['Logo 1.jpg','Logo1.jpg','logo 1.jpg','logo1.jpg','Logo 1.png'];var idx=parseInt(this.dataset.fbIdx||'0',10);if(idx<fallbacks.length){this.dataset.fbIdx=String(idx+1);this.src=fallbacks[idx];}else{this.style.display='none';if(this.nextElementSibling){this.nextElementSibling.classList.remove('hidden');}}"
                             >
-                            <svg viewBox="0 0 200 200" class="hidden w-full h-full rounded-xl bg-navy-900 drop-shadow-[0_0_24px_rgba(212,175,55,0.45)]">
+                            <svg viewBox="0 0 200 200" class="hidden w-full h-full rounded-xl bg-transparent drop-shadow-[0_0_20px_rgba(212,175,55,0.4)]">
                                 <use href="#celericont-symbol-group" width="200" height="200"/>
                             </svg>
                         </div>
