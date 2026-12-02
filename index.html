@@ -92,6 +92,11 @@
             background-color: #0E1933;
             background-image: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.06) 0%, transparent 45%);
         }
+
+        /* Garante fundo azul em qualquer contêiner de símbolo ou logo */
+        .symbol-blue-box {
+            background: radial-gradient(circle at 50% 35%, #162447 0%, #0B132B 75%, #070B19 100%);
+        }
         
         .glass-card {
             position: relative;
@@ -210,9 +215,11 @@
     <!-- Barra de Progresso Superior -->
     <div id="scroll-progress"></div>
 
-    <!-- Definição Vetorial de Fallback do Símbolo da Celericont -->
+    <!-- Definição Vetorial do Símbolo da Celericont com Fundo Azul -->
     <svg style="display: none;">
         <symbol id="celericont-symbol" viewBox="0 0 200 200">
+            <rect x="0" y="0" width="200" height="200" fill="#0B132B"/>
+            <circle cx="100" cy="100" r="92" fill="#13203E"/>
             <path d="M 148 42 A 80 80 0 1 0 148 158" fill="none" stroke="#C0C0C0" stroke-width="18" stroke-linecap="round"/>
             <path d="M 132 62 A 55 55 0 1 0 132 138" fill="none" stroke="#D4AF37" stroke-width="14" stroke-linecap="round"/>
             <polyline points="72,118 90,102 108,120 138,76" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -226,15 +233,15 @@
             <div id="header-inner" class="flex items-center justify-between h-20 transition-all duration-300">
                 <!-- Logotipo Esquerdo -->
                 <a href="index.html" class="flex items-center space-x-3 group">
-                    <div class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center shrink-0 rounded-full overflow-hidden border border-gold/30 bg-navy-900">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center shrink-0 rounded-full overflow-hidden border border-gold/30 symbol-blue-box">
                         <img
                             src="Logo .png"
                             alt="Símbolo Celericont"
                             data-fallback-src="Logo 1.jpg"
-                            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300"
+                            class="w-full h-full object-cover bg-navy-900 transform group-hover:scale-105 transition-transform duration-300"
                             onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){ this.src = this.dataset.fallbackSrc; } else { this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); }"
                         >
-                        <svg class="hidden w-full h-full transform group-hover:scale-105 transition-transform duration-300">
+                        <svg class="hidden w-full h-full bg-navy-900 transform group-hover:scale-105 transition-transform duration-300">
                             <use href="#celericont-symbol"/>
                         </svg>
                     </div>
@@ -346,21 +353,21 @@
                     </div>
                 </div>
 
-                <!-- Hero Card Direito -->
+                <!-- Hero Card Direito com Fundo Azul no Símbolo -->
                 <div class="lg:col-span-5 relative animate-float-slow">
                     <div class="glass-card rounded-3xl p-8 relative shadow-2xl border border-gold/30 text-center flex flex-col items-center">
                         <h3 class="text-2xl font-serif font-bold text-slate-100 uppercase text-gold-metallic mb-1">CELERICONT</h3>
                         <p class="text-[11px] uppercase text-silver-metallic tracking-[0.15em] font-medium mb-4">Soluções Contábeis Inteligentes</p>
 
-                        <div class="w-48 h-44 sm:w-56 sm:h-48 my-2 relative flex items-center justify-center rounded-2xl overflow-hidden border border-gold/25 bg-navy-950/70 p-2">
+                        <div class="w-48 h-44 sm:w-56 sm:h-48 my-2 relative flex items-center justify-center rounded-2xl overflow-hidden border border-gold/25 symbol-blue-box p-2">
                             <img
                                 src="Gemini_Generated_Image_s2lbxts2lbxts2lb.jpg"
                                 alt="Logo Celericont Contabilidade e Consultoria"
                                 data-fallback-src="Logo 1.jpg"
-                                class="w-full h-full object-contain drop-shadow-[0_0_20px_rgba(212,175,55,0.35)]"
+                                class="w-full h-full object-contain rounded-xl bg-navy-900 drop-shadow-[0_0_20px_rgba(212,175,55,0.35)]"
                                 onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){ this.src = this.dataset.fallbackSrc; } else { this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); }"
                             >
-                            <svg class="hidden w-full h-full drop-shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                            <svg class="hidden w-full h-full rounded-xl bg-navy-900 drop-shadow-[0_0_20px_rgba(212,175,55,0.4)]">
                                 <use href="#celericont-symbol"/>
                             </svg>
                         </div>
@@ -852,15 +859,15 @@
             <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                 <!-- Marca Rodapé -->
                 <div class="flex items-center space-x-3">
-                    <div class="w-8 h-8 flex items-center justify-center rounded-full overflow-hidden border border-gold/30 bg-navy-900">
+                    <div class="w-8 h-8 flex items-center justify-center rounded-full overflow-hidden border border-gold/30 symbol-blue-box">
                         <img
                             src="Logo .png"
                             alt="Logo Celericont"
                             data-fallback-src="Logo 1.jpg"
-                            class="w-full h-full object-cover"
+                            class="w-full h-full object-cover bg-navy-900"
                             onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){ this.src = this.dataset.fallbackSrc; } else { this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); }"
                         >
-                        <svg class="hidden w-full h-full">
+                        <svg class="hidden w-full h-full bg-navy-900">
                             <use href="#celericont-symbol"/>
                         </svg>
                     </div>
@@ -1228,4 +1235,3 @@
     </script>
 </body>
 </html>
-```[cite: 1]
