@@ -216,15 +216,17 @@
     <div id="scroll-progress"></div>
 
     <!-- Definição Vetorial do Símbolo da Celericont com Fundo Azul -->
-    <svg style="display: none;">
-        <symbol id="celericont-symbol" viewBox="0 0 200 200">
-            <rect x="0" y="0" width="200" height="200" fill="#0B132B"/>
-            <circle cx="100" cy="100" r="92" fill="#13203E"/>
-            <path d="M 148 42 A 80 80 0 1 0 148 158" fill="none" stroke="#C0C0C0" stroke-width="18" stroke-linecap="round"/>
-            <path d="M 132 62 A 55 55 0 1 0 132 138" fill="none" stroke="#D4AF37" stroke-width="14" stroke-linecap="round"/>
-            <polyline points="72,118 90,102 108,120 138,76" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-            <polygon points="138,76 122,79 130,95" fill="#FFFFFF"/>
-        </symbol>
+    <svg style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true">
+        <defs>
+            <g id="celericont-symbol-group">
+                <rect x="0" y="0" width="200" height="200" fill="#0B132B"/>
+                <circle cx="100" cy="100" r="92" fill="#13203E"/>
+                <path d="M 148 42 A 80 80 0 1 0 148 158" fill="none" stroke="#C0C0C0" stroke-width="18" stroke-linecap="round"/>
+                <path d="M 132 62 A 55 55 0 1 0 132 138" fill="none" stroke="#D4AF37" stroke-width="14" stroke-linecap="round"/>
+                <polyline points="72,118 90,102 108,120 138,76" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                <polygon points="138,76 122,79 130,95" fill="#FFFFFF"/>
+            </g>
+        </defs>
     </svg>
 
     <!-- 1. Cabeçalho Fixo -->
@@ -237,12 +239,12 @@
                         <img
                             src="Logo .png"
                             alt="Símbolo Celericont"
-                            data-fallback-src="Logo 1.jpg"
+                            data-fb-idx="0"
                             class="w-full h-full object-cover bg-navy-900 transform group-hover:scale-105 transition-transform duration-300"
-                            onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){ this.src = this.dataset.fallbackSrc; } else { this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); }"
+                            onerror="var fallbacks=['Logo 1.jpg','Logo1.jpg','logo 1.jpg','logo1.jpg','Logo 1.png'];var idx=parseInt(this.dataset.fbIdx||'0',10);if(idx<fallbacks.length){this.dataset.fbIdx=String(idx+1);this.src=fallbacks[idx];}else{this.style.display='none';if(this.nextElementSibling){this.nextElementSibling.classList.remove('hidden');}}"
                         >
-                        <svg class="hidden w-full h-full bg-navy-900 transform group-hover:scale-105 transition-transform duration-300">
-                            <use href="#celericont-symbol"/>
+                        <svg viewBox="0 0 200 200" class="hidden w-full h-full bg-navy-900 transform group-hover:scale-105 transition-transform duration-300">
+                            <use href="#celericont-symbol-group" width="200" height="200"/>
                         </svg>
                     </div>
                     <div class="flex flex-col">
@@ -353,22 +355,22 @@
                     </div>
                 </div>
 
-                <!-- Hero Card Direito com Fundo Azul no Símbolo -->
+                <!-- Hero Card Direito com Fundo Azul e Logo Maior -->
                 <div class="lg:col-span-5 relative animate-float-slow">
                     <div class="glass-card rounded-3xl p-8 relative shadow-2xl border border-gold/30 text-center flex flex-col items-center">
                         <h3 class="text-2xl font-serif font-bold text-slate-100 uppercase text-gold-metallic mb-1">CELERICONT</h3>
                         <p class="text-[11px] uppercase text-silver-metallic tracking-[0.15em] font-medium mb-4">Soluções Contábeis Inteligentes</p>
 
-                        <div class="w-48 h-44 sm:w-56 sm:h-48 my-2 relative flex items-center justify-center rounded-2xl overflow-hidden border border-gold/25 symbol-blue-box p-2">
+                        <div class="w-60 h-56 sm:w-72 sm:h-64 my-2 relative flex items-center justify-center rounded-2xl overflow-hidden border border-gold/25 symbol-blue-box p-2.5">
                             <img
                                 src="Gemini_Generated_Image_s2lbxts2lbxts2lb.jpg"
                                 alt="Logo Celericont Contabilidade e Consultoria"
-                                data-fallback-src="Logo 1.jpg"
-                                class="w-full h-full object-contain rounded-xl bg-navy-900 drop-shadow-[0_0_20px_rgba(212,175,55,0.35)]"
-                                onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){ this.src = this.dataset.fallbackSrc; } else { this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); }"
+                                data-fb-idx="0"
+                                class="w-full h-full object-contain rounded-xl bg-navy-900 drop-shadow-[0_0_24px_rgba(212,175,55,0.4)]"
+                                onerror="var fallbacks=['Logo 1.jpg','Logo1.jpg','logo 1.jpg','logo1.jpg','Logo 1.png'];var idx=parseInt(this.dataset.fbIdx||'0',10);if(idx<fallbacks.length){this.dataset.fbIdx=String(idx+1);this.src=fallbacks[idx];}else{this.style.display='none';if(this.nextElementSibling){this.nextElementSibling.classList.remove('hidden');}}"
                             >
-                            <svg class="hidden w-full h-full rounded-xl bg-navy-900 drop-shadow-[0_0_20px_rgba(212,175,55,0.4)]">
-                                <use href="#celericont-symbol"/>
+                            <svg viewBox="0 0 200 200" class="hidden w-full h-full rounded-xl bg-navy-900 drop-shadow-[0_0_24px_rgba(212,175,55,0.45)]">
+                                <use href="#celericont-symbol-group" width="200" height="200"/>
                             </svg>
                         </div>
 
@@ -863,12 +865,12 @@
                         <img
                             src="Logo .png"
                             alt="Logo Celericont"
-                            data-fallback-src="Logo 1.jpg"
+                            data-fb-idx="0"
                             class="w-full h-full object-cover bg-navy-900"
-                            onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){ this.src = this.dataset.fallbackSrc; } else { this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); }"
+                            onerror="var fallbacks=['Logo 1.jpg','Logo1.jpg','logo 1.jpg','logo1.jpg','Logo 1.png'];var idx=parseInt(this.dataset.fbIdx||'0',10);if(idx<fallbacks.length){this.dataset.fbIdx=String(idx+1);this.src=fallbacks[idx];}else{this.style.display='none';if(this.nextElementSibling){this.nextElementSibling.classList.remove('hidden');}}"
                         >
-                        <svg class="hidden w-full h-full bg-navy-900">
-                            <use href="#celericont-symbol"/>
+                        <svg viewBox="0 0 200 200" class="hidden w-full h-full bg-navy-900">
+                            <use href="#celericont-symbol-group" width="200" height="200"/>
                         </svg>
                     </div>
                     <span class="text-sm font-serif font-bold text-white uppercase tracking-wider">Celericont Contabilidade</span>
