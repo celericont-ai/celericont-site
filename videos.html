@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
-    <script async src="[https://www.googletagmanager.com/gtm.js?id=GTM-P83TWFNJ](https://www.googletagmanager.com/gtm.js?id=GTM-P83TWFNJ)"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P83TWFNJ"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -17,13 +17,13 @@
     <link rel="shortcut icon" href="/favicon.svg">
 
     <!-- Tailwind CSS CDN -->
-    <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts Inter & Cinzel -->
-    <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
-    <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
-    <link href="[https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap](https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap)" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- FontAwesome 6 CDN -->
-    <link rel="stylesheet" href="[https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css)">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
     <script>
         tailwind.config = {
@@ -45,16 +45,6 @@
                             DEFAULT: '#C0C0C0',
                             light: '#E8E8E8',
                             dark: '#8A95A5'
-                        },
-                        emerald: {
-                            DEFAULT: '#10B981',
-                            light: '#34D399',
-                            dark: '#059669'
-                        },
-                        cyan: {
-                            DEFAULT: '#38BDF8',
-                            light: '#7DD3FC',
-                            dark: '#0284C7'
                         }
                     },
                     fontFamily: {
@@ -70,33 +60,18 @@
             background-color: #0B132B;
             background-image: radial-gradient(circle at 50% 20%, #1C2541 0%, #0B132B 70%, #050814 100%);
         }
-
-        .bg-section-deep {
-            background-color: #0D162F;
-            background-image: radial-gradient(circle at 80% 20%, rgba(56, 189, 248, 0.06) 0%, transparent 45%),
-                              radial-gradient(circle at 15% 80%, rgba(212, 175, 55, 0.07) 0%, transparent 50%);
-        }
-
-        .bg-section-petrol {
-            background-color: #081526;
-            background-image: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.08) 0%, transparent 55%),
-                              linear-gradient(180deg, #070E1D 0%, #0B192E 100%);
-        }
         
         .glass-card {
-            position: relative;
-            background: rgba(28, 37, 65, 0.42);
+            background: rgba(28, 37, 65, 0.45);
             backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(212, 175, 55, 0.22);
+            border: 1px solid rgba(212, 175, 55, 0.2);
             box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
-            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease, background 0.25s ease;
         }
 
         .glass-card-hover:hover {
-            transform: translateY(-5px);
             border-color: rgba(212, 175, 55, 0.55);
-            box-shadow: 0 18px 38px rgba(0, 0, 0, 0.6), 0 0 25px rgba(212, 175, 55, 0.22);
+            box-shadow: 0 0 28px rgba(212, 175, 55, 0.2);
+            transform: translateY(-4px);
         }
 
         .text-gold-metallic {
@@ -122,36 +97,11 @@
             border-color: #D4AF37;
             font-weight: 700;
         }
-
-        #scroll-progress {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 3px;
-            background: linear-gradient(90deg, #38BDF8, #D4AF37, #10B981);
-            z-index: 9999;
-            width: 0%;
-            transition: width 0.1s ease-out;
-        }
-
-        .reveal-on-scroll {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-
-        .reveal-on-scroll.is-visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
     </style>
 </head>
-<body class="font-sans bg-navy-texture text-slate-200 antialiased selection:bg-gold selection:text-navy-950 overflow-x-hidden">
+<body class="font-sans bg-navy-texture text-slate-200 antialiased selection:bg-gold selection:text-navy-950">
 
-    <!-- Barra de Progresso Superior -->
-    <div id="scroll-progress"></div>
-
-    <!-- Definição Vetorial de Fallback do Símbolo da Celericont -->
+    <!-- Definição Vetorial do Símbolo da Celericont -->
     <svg style="display: none;">
         <symbol id="celericont-symbol" viewBox="0 0 200 200">
             <path d="M 148 42 A 80 80 0 1 0 148 158" fill="none" stroke="#C0C0C0" stroke-width="18" stroke-linecap="round"/>
@@ -162,20 +112,13 @@
     </svg>
 
     <!-- 1. Cabeçalho Fixo -->
-    <header id="main-header" class="fixed top-0 left-0 w-full z-50 bg-navy-950/90 backdrop-blur-md border-b border-gold/20 transition-all duration-300">
+    <header class="fixed top-0 left-0 w-full z-50 bg-navy-950/90 backdrop-blur-md border-b border-gold/20 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div id="header-inner" class="flex items-center justify-between h-20 transition-all duration-300">
+            <div class="flex items-center justify-between h-20">
                 <!-- Logotipo Esquerdo -->
                 <a href="index.html" class="flex items-center space-x-3 group">
-                    <div class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center shrink-0 rounded-full overflow-hidden border border-gold/30 bg-navy-900">
-                        <img
-                            src="Logo .png"
-                            alt="Símbolo Celericont"
-                            data-fallback-src="Logo 1.jpg"
-                            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300"
-                            onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){ this.src = this.dataset.fallbackSrc; } else { this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); }"
-                        >
-                        <svg class="hidden w-full h-full transform group-hover:scale-105 transition-transform duration-300">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center shrink-0">
+                        <svg class="w-full h-full transform group-hover:scale-105 transition-transform duration-300">
                             <use href="#celericont-symbol"/>
                         </svg>
                     </div>
@@ -187,18 +130,18 @@
 
                 <!-- Desktop Navigation Links -->
                 <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-slate-300">
-                    <a href="index.html" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all" translate="no"><span lang="pt">Início</span></a>
-                    <a href="index.html#sobre" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Sobre Nós</a>
-                    <a href="index.html#servicos" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Serviços</a>
-                    <a href="index.html#simulador" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Simulador</a>
-                    <a href="videos.html" class="text-gold font-semibold border-b-2 border-gold pb-1 transition-all">Vídeos & Aulas</a>
-                    <a href="blog.html" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Blog & Dicas</a>
-                    <a href="index.html#contato" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Contato</a>
+                    <a href="index.html" class="hover:text-gold transition-colors" translate="no"><span lang="pt">Início</span></a>
+                    <a href="index.html#sobre" class="hover:text-gold transition-colors">Sobre Nós</a>
+                    <a href="index.html#servicos" class="hover:text-gold transition-colors">Serviços</a>
+                    <a href="index.html#simulador" class="hover:text-gold transition-colors">Simulador</a>
+                    <a href="videos.html" class="text-gold font-semibold border-b-2 border-gold pb-1">Vídeos & Aulas</a>
+                    <a href="blog.html" class="hover:text-gold transition-colors">Blog & Dicas</a>
+                    <a href="index.html#contato" class="hover:text-gold transition-colors">Contato</a>
                 </nav>
 
                 <!-- Desktop CTA Button -->
                 <div class="hidden lg:flex items-center space-x-4">
-                    <a href="[https://wa.me/5512992163772?text=Ol%C3%A1!%20Estava%20assistindo%20aos%20v%C3%ADdeos%20no%20site%20da%20Celericont](https://wa.me/5512992163772?text=Ol%C3%A1!%20Estava%20assistindo%20aos%20v%C3%ADdeos%20no%20site%20da%20Celericont)." 
+                    <a href="https://wa.me/5512992163772?text=Ol%C3%A1!%20Estava%20assistindo%20aos%20v%C3%ADdeos%20no%20site%20da%20Celericont." 
                        target="_blank" 
                        rel="noopener noreferrer"
                        class="inline-flex items-center px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider btn-gold transition-all duration-200 transform hover:-translate-y-0.5">
@@ -226,7 +169,7 @@
             <a href="blog.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:text-gold hover:bg-navy-900">Blog & Dicas</a>
             <a href="index.html#contato" class="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:text-gold hover:bg-navy-900">Contato</a>
             <div class="pt-2">
-                <a href="[https://wa.me/5512992163772](https://wa.me/5512992163772)" 
+                <a href="https://wa.me/5512992163772" 
                    target="_blank" 
                    rel="noopener noreferrer"
                    class="w-full flex items-center justify-center px-5 py-3 rounded-xl text-sm font-bold uppercase btn-gold">
@@ -240,13 +183,12 @@
     <!-- 2. Cabeçalho da Biblioteca de Vídeos & Aula em Destaque -->
     <section class="relative pt-32 pb-16 overflow-hidden">
         <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-gold/10 rounded-full blur-[130px] pointer-events-none"></div>
-        <div class="absolute bottom-0 right-0 w-[380px] h-[380px] bg-cyan/10 rounded-full blur-[120px] pointer-events-none"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <!-- Título da Seção -->
             <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
                 <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold text-xs font-semibold uppercase tracking-wider">
-                    <i class="fa-brands fa-youtube text-cyan"></i>
+                    <i class="fa-brands fa-youtube text-gold"></i>
                     <span>Celericont Academy & Canal Oficial</span>
                 </div>
                 <h1 class="text-3xl sm:text-5xl font-serif font-bold text-white leading-tight">
@@ -265,7 +207,7 @@
                         <div class="aspect-video w-full rounded-2xl overflow-hidden border border-gold/30 shadow-[0_0_25px_rgba(0,0,0,0.6)] bg-navy-950">
                             <iframe 
                                 class="w-full h-full" 
-                                src="[https://www.youtube.com/embed/O5fIT_j50C4?rel=0](https://www.youtube.com/embed/O5fIT_j50C4?rel=0)" 
+                                src="https://www.youtube.com/embed/O5fIT_j50C4?rel=0" 
                                 title="Aulas em breve | Celericont — Contabilidade & Consultoria" 
                                 frameborder="0" 
                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
@@ -277,8 +219,8 @@
                     <!-- Informações da Aula em Destaque -->
                     <div class="lg:col-span-5 space-y-5">
                         <div class="flex items-center space-x-2">
-                            <span class="px-3 py-1 rounded-full bg-emerald/15 text-emerald-light border border-emerald/35 font-bold text-[10px] uppercase tracking-wider">Apresentação Oficial</span>
-                            <span class="text-xs text-cyan"><i class="fa-regular fa-clock mr-1"></i> Aulas em Breve</span>
+                            <span class="px-3 py-1 rounded-full bg-gold text-navy-950 font-bold text-[10px] uppercase tracking-wider">Apresentação Oficial</span>
+                            <span class="text-xs text-slate-400"><i class="fa-regular fa-clock mr-1"></i> Aulas em Breve</span>
                         </div>
                         <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white leading-snug">
                             Celericont Academy: Aulas e Minicursos em Breve
@@ -287,17 +229,17 @@
                             Estamos preparando uma série completa de aulas práticas sobre Fator R, Imposto de Renda, Simples Nacional e Reforma Tributária. Inscreva-se no canal para ser avisado assim que os módulos forem publicados.
                         </p>
                         <div class="pt-2 flex flex-col sm:flex-row gap-3">
-                            <a href="[https://wa.me/5512992163772?text=Ol%C3%A1!%20Vi%20o%20v%C3%ADdeo%20no%20site%20da%20Celericont%20e%20quero%20uma%20an%C3%A1lise%20tribut%C3%A1ria](https://wa.me/5512992163772?text=Ol%C3%A1!%20Vi%20o%20v%C3%ADdeo%20no%20site%20da%20Celericont%20e%20quero%20uma%20an%C3%A1lise%20tribut%C3%A1ria)." 
+                            <a href="https://wa.me/5512992163772?text=Ol%C3%A1!%20Vi%20o%20v%C3%ADdeo%20no%20site%20da%20Celericont%20e%20quero%20uma%20an%C3%A1lise%20tribut%C3%A1ria." 
                                target="_blank" 
                                rel="noopener noreferrer"
                                class="px-6 py-3.5 rounded-xl font-bold uppercase tracking-wider text-xs btn-gold text-center flex items-center justify-center">
                                 <i class="fa-brands fa-whatsapp text-base mr-2"></i>
                                 Falar com Contador
                             </a>
-                            <a href="[https://www.youtube.com/@Celericont](https://www.youtube.com/@Celericont)" 
+                            <a href="https://www.youtube.com/@Celericont" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               class="px-5 py-3.5 rounded-xl font-semibold uppercase tracking-wider text-xs bg-navy-900 border border-cyan/30 text-slate-200 hover:border-cyan hover:text-cyan transition-all text-center flex items-center justify-center">
+                               class="px-5 py-3.5 rounded-xl font-semibold uppercase tracking-wider text-xs bg-navy-900 border border-gold/30 text-slate-200 hover:border-gold hover:text-gold transition-all text-center flex items-center justify-center">
                                 <i class="fa-brands fa-youtube text-base mr-2 text-red-500"></i>
                                 Inscrever-se
                             </a>
@@ -309,7 +251,7 @@
     </section>
 
     <!-- 3. Grade de Vídeos com Filtros por Categoria -->
-    <section class="py-12 pb-24 bg-section-petrol border-t border-gold/10 relative reveal-on-scroll">
+    <section class="py-12 pb-24 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <!-- Barra de Filtros -->
@@ -320,10 +262,10 @@
                     <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs border border-gold/30 transition-all">
                         Todos os Vídeos
                     </button>
-                    <button data-filter="simples" class="filter-btn px-4 py-2 rounded-full text-xs bg-navy-900/80 text-slate-300 border border-gold/20 hover:border-emerald/50 transition-all">
+                    <button data-filter="simples" class="filter-btn px-4 py-2 rounded-full text-xs bg-navy-900/80 text-slate-300 border border-gold/20 hover:border-gold/50 transition-all">
                         Simples Nacional & Fator R
                     </button>
-                    <button data-filter="irpf" class="filter-btn px-4 py-2 rounded-full text-xs bg-navy-900/80 text-slate-300 border border-gold/20 hover:border-cyan/50 transition-all">
+                    <button data-filter="irpf" class="filter-btn px-4 py-2 rounded-full text-xs bg-navy-900/80 text-slate-300 border border-gold/20 hover:border-gold/50 transition-all">
                         Imposto de Renda
                     </button>
                     <button data-filter="reforma" class="filter-btn px-4 py-2 rounded-full text-xs bg-navy-900/80 text-slate-300 border border-gold/20 hover:border-gold/50 transition-all">
@@ -339,11 +281,11 @@
                 <div class="video-card glass-card glass-card-hover rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between" data-category="simples">
                     <div>
                         <div class="aspect-video w-full bg-navy-950 border-b border-gold/20">
-                            <iframe class="w-full h-full" src="[https://www.youtube.com/embed/O5fIT_j50C4?rel=0](https://www.youtube.com/embed/O5fIT_j50C4?rel=0)" title="Fator R na Prática" frameborder="0" allowfullscreen></iframe>
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/O5fIT_j50C4?rel=0" title="Fator R na Prática" frameborder="0" allowfullscreen></iframe>
                         </div>
                         <div class="p-6">
                             <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-0.5 rounded-full bg-emerald/15 text-emerald-light font-bold text-[10px] uppercase tracking-wider border border-emerald/35">Simples Nacional</span>
+                                <span class="px-2.5 py-0.5 rounded-full bg-gold/10 text-gold font-bold text-[10px] uppercase tracking-wider border border-gold/30">Simples Nacional</span>
                                 <span class="text-[11px] text-slate-400">Em Breve</span>
                             </div>
                             <h4 class="text-lg font-serif font-bold text-white mb-2">Como Calcular o Fator R e Pagar Apenas 6%</h4>
@@ -363,11 +305,11 @@
                 <div class="video-card glass-card glass-card-hover rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between" data-category="irpf">
                     <div>
                         <div class="aspect-video w-full bg-navy-950 border-b border-gold/20">
-                            <iframe class="w-full h-full" src="[https://www.youtube.com/embed/O5fIT_j50C4?rel=0](https://www.youtube.com/embed/O5fIT_j50C4?rel=0)" title="Minicurso Imposto de Renda" frameborder="0" allowfullscreen></iframe>
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/O5fIT_j50C4?rel=0" title="Minicurso Imposto de Renda" frameborder="0" allowfullscreen></iframe>
                         </div>
                         <div class="p-6">
                             <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-0.5 rounded-full bg-cyan/15 text-cyan font-bold text-[10px] uppercase tracking-wider border border-cyan/35">Imposto de Renda</span>
+                                <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-200 font-bold text-[10px] uppercase tracking-wider border border-slate-600">Imposto de Renda</span>
                                 <span class="text-[11px] text-slate-400">Em Breve</span>
                             </div>
                             <h4 class="text-lg font-serif font-bold text-white mb-2">Minicurso IRPF: Quem Está Obrigado a Declarar?</h4>
@@ -377,7 +319,7 @@
                         </div>
                     </div>
                     <div class="px-6 pb-6 pt-2">
-                        <a href="[https://wa.me/5512992163772?text=Quero%20ajuda%20com%20meu%20Imposto%20de%20Renda](https://wa.me/5512992163772?text=Quero%20ajuda%20com%20meu%20Imposto%20de%20Renda)." target="_blank" class="inline-flex items-center text-xs font-bold text-gold hover:text-gold-light uppercase tracking-wider">
+                        <a href="https://wa.me/5512992163772?text=Quero%20ajuda%20com%20meu%20Imposto%20de%20Renda." target="_blank" class="inline-flex items-center text-xs font-bold text-gold hover:text-gold-light uppercase tracking-wider">
                             Solicitar Declaração <i class="fa-solid fa-arrow-right ml-2"></i>
                         </a>
                     </div>
@@ -387,7 +329,7 @@
                 <div class="video-card glass-card glass-card-hover rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between" data-category="reforma">
                     <div>
                         <div class="aspect-video w-full bg-navy-950 border-b border-gold/20">
-                            <iframe class="w-full h-full" src="[https://www.youtube.com/embed/O5fIT_j50C4?rel=0](https://www.youtube.com/embed/O5fIT_j50C4?rel=0)" title="Reforma Tributária no Simples" frameborder="0" allowfullscreen></iframe>
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/O5fIT_j50C4?rel=0" title="Reforma Tributária no Simples" frameborder="0" allowfullscreen></iframe>
                         </div>
                         <div class="p-6">
                             <div class="flex items-center justify-between mb-3">
@@ -411,11 +353,11 @@
                 <div class="video-card glass-card glass-card-hover rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between" data-category="simples">
                     <div>
                         <div class="aspect-video w-full bg-navy-950 border-b border-gold/20">
-                            <iframe class="w-full h-full" src="[https://www.youtube.com/embed/O5fIT_j50C4?rel=0](https://www.youtube.com/embed/O5fIT_j50C4?rel=0)" title="Distribuição de Lucros" frameborder="0" allowfullscreen></iframe>
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/O5fIT_j50C4?rel=0" title="Distribuição de Lucros" frameborder="0" allowfullscreen></iframe>
                         </div>
                         <div class="p-6">
                             <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-0.5 rounded-full bg-emerald/15 text-emerald-light font-bold text-[10px] uppercase tracking-wider border border-emerald/35">Simples Nacional</span>
+                                <span class="px-2.5 py-0.5 rounded-full bg-gold/10 text-gold font-bold text-[10px] uppercase tracking-wider border border-gold/30">Simples Nacional</span>
                                 <span class="text-[11px] text-slate-400">Em Breve</span>
                             </div>
                             <h4 class="text-lg font-serif font-bold text-white mb-2">Pró-Labore vs Distribuição de Lucros Isenta</h4>
@@ -435,11 +377,11 @@
                 <div class="video-card glass-card glass-card-hover rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between" data-category="irpf">
                     <div>
                         <div class="aspect-video w-full bg-navy-950 border-b border-gold/20">
-                            <iframe class="w-full h-full" src="[https://www.youtube.com/embed/O5fIT_j50C4?rel=0](https://www.youtube.com/embed/O5fIT_j50C4?rel=0)" title="Investimentos no IRPF" frameborder="0" allowfullscreen></iframe>
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/O5fIT_j50C4?rel=0" title="Investimentos no IRPF" frameborder="0" allowfullscreen></iframe>
                         </div>
                         <div class="p-6">
                             <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-0.5 rounded-full bg-cyan/15 text-cyan font-bold text-[10px] uppercase tracking-wider border border-cyan/35">Imposto de Renda</span>
+                                <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-200 font-bold text-[10px] uppercase tracking-wider border border-slate-600">Imposto de Renda</span>
                                 <span class="text-[11px] text-slate-400">Em Breve</span>
                             </div>
                             <h4 class="text-lg font-serif font-bold text-white mb-2">Como Declarar Ações, FIIs e Renda Fixa</h4>
@@ -449,7 +391,7 @@
                         </div>
                     </div>
                     <div class="px-6 pb-6 pt-2">
-                        <a href="[https://wa.me/5512992163772?text=Preciso%20de%20suporte%20para%20declarar%20investimentos](https://wa.me/5512992163772?text=Preciso%20de%20suporte%20para%20declarar%20investimentos)." target="_blank" class="inline-flex items-center text-xs font-bold text-gold hover:text-gold-light uppercase tracking-wider">
+                        <a href="https://wa.me/5512992163772?text=Preciso%20de%20suporte%20para%20declarar%20investimentos." target="_blank" class="inline-flex items-center text-xs font-bold text-gold hover:text-gold-light uppercase tracking-wider">
                             Falar com Especialista <i class="fa-solid fa-arrow-right ml-2"></i>
                         </a>
                     </div>
@@ -459,7 +401,7 @@
                 <div class="video-card glass-card glass-card-hover rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between" data-category="reforma">
                     <div>
                         <div class="aspect-video w-full bg-navy-950 border-b border-gold/20">
-                            <iframe class="w-full h-full" src="[https://www.youtube.com/embed/O5fIT_j50C4?rel=0](https://www.youtube.com/embed/O5fIT_j50C4?rel=0)" title="Split Payment" frameborder="0" allowfullscreen></iframe>
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/O5fIT_j50C4?rel=0" title="Split Payment" frameborder="0" allowfullscreen></iframe>
                         </div>
                         <div class="p-6">
                             <div class="flex items-center justify-between mb-3">
@@ -484,7 +426,7 @@
     </section>
 
     <!-- 4. Banner CTA Final -->
-    <section class="py-16 bg-section-deep border-t border-gold/20 reveal-on-scroll">
+    <section class="py-16 bg-navy-950 border-t border-gold/20">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div class="glass-card rounded-3xl p-8 sm:p-12 border border-gold/30 space-y-6">
                 <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white">
@@ -497,7 +439,7 @@
                     <a href="index.html#simulador" class="px-8 py-4 rounded-xl font-bold uppercase tracking-wider text-xs btn-gold">
                         Simular Regime Tributário
                     </a>
-                    <a href="blog.html" class="px-8 py-4 rounded-xl font-bold uppercase tracking-wider text-xs bg-navy-900 border border-cyan/30 text-slate-200 hover:border-cyan hover:text-cyan transition-all">
+                    <a href="blog.html" class="px-8 py-4 rounded-xl font-bold uppercase tracking-wider text-xs bg-navy-900 border border-gold/30 text-slate-200 hover:border-gold hover:text-gold transition-all">
                         Ler Dicas no Blog
                     </a>
                 </div>
@@ -510,15 +452,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                 <div class="flex items-center space-x-3">
-                    <div class="w-8 h-8 flex items-center justify-center rounded-full overflow-hidden border border-gold/30 bg-navy-900">
-                        <img
-                            src="Logo .png"
-                            alt="Logo Celericont"
-                            data-fallback-src="Logo 1.jpg"
-                            class="w-full h-full object-cover"
-                            onerror="if(this.dataset.fallbackSrc && this.src !== this.dataset.fallbackSrc){ this.src = this.dataset.fallbackSrc; } else { this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); }"
-                        >
-                        <svg class="hidden w-full h-full">
+                    <div class="w-8 h-8 flex items-center justify-center">
+                        <svg class="w-full h-full">
                             <use href="#celericont-symbol"/>
                         </svg>
                     </div>
@@ -530,16 +465,16 @@
                 </div>
 
                 <div class="flex space-x-4 text-sm">
-                    <a href="[https://www.instagram.com/celericont/](https://www.instagram.com/celericont/)" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-gold transition-colors" aria-label="Instagram">
+                    <a href="https://www.instagram.com/celericont/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-gold transition-colors" aria-label="Instagram">
                         <i class="fa-brands fa-instagram text-base"></i>
                     </a>
-                    <a href="[https://www.facebook.com/celericont.contabilidade](https://www.facebook.com/celericont.contabilidade)" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-gold transition-colors" aria-label="Facebook">
+                    <a href="https://www.facebook.com/celericont.contabilidade" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-gold transition-colors" aria-label="Facebook">
                         <i class="fa-brands fa-facebook-f text-base"></i>
                     </a>
-                    <a href="[https://www.youtube.com/@Celericont](https://www.youtube.com/@Celericont)" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-gold transition-colors" aria-label="YouTube">
+                    <a href="https://www.youtube.com/@Celericont" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-gold transition-colors" aria-label="YouTube">
                         <i class="fa-brands fa-youtube text-base"></i>
                     </a>
-                    <a href="[https://wa.me/5512992163772](https://wa.me/5512992163772)" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-emerald-light transition-colors" aria-label="WhatsApp">
+                    <a href="https://wa.me/5512992163772" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-gold transition-colors" aria-label="WhatsApp">
                         <i class="fa-brands fa-whatsapp text-base"></i>
                     </a>
                 </div>
@@ -551,50 +486,11 @@
     <script>
         document.getElementById('year').textContent = new Date().getFullYear();
 
+        // Menu Mobile
         const menuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
-        const headerInner = document.getElementById('header-inner');
-        const scrollProgress = document.getElementById('scroll-progress');
-
         menuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
-        });
-
-        window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
-            scrollProgress.style.width = scrolled + '%';
-
-            if (winScroll > 40) {
-                headerInner.classList.remove('h-20');
-                headerInner.classList.add('h-16');
-            } else {
-                headerInner.classList.remove('h-16');
-                headerInner.classList.add('h-20');
-            }
-        });
-
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('is-visible');
-                }
-            });
-        }, { threshold: 0.12 });
-
-        document.querySelectorAll('.reveal-on-scroll').forEach(el => revealObserver.observe(el));
-
-        document.querySelectorAll('.glass-card').forEach(card => {
-            card.addEventListener('mousemove', (e) => {
-                const rect = card.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                card.style.background = `radial-gradient(circle at ${x}px ${y}px, rgba(212, 175, 55, 0.14), rgba(28, 37, 65, 0.42) 62%)`;
-            });
-            card.addEventListener('mouseleave', () => {
-                card.style.background = 'rgba(28, 37, 65, 0.42)';
-            });
         });
 
         // Filtro de Categorias de Vídeos
