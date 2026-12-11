@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P83TWFNJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificado Digital e-CNPJ e e-CPF | Celericont Contabilidade</title>
+    <meta name="description" content="Emita seu Certificado Digital e-CNPJ A1 ou e-CPF A1 100% online por videoconferência em menos de 5 minutos com suporte especializado da Celericont.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="shortcut icon" href="/favicon.svg">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Inter & Cinzel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            800: '#141E30',
+                            900: '#0B132B',
+                            950: '#070B19'
+                        },
+                        gold: {
+                            DEFAULT: '#C5A059',
+                            light: '#DFC386',
+                            dark: '#996515',
+                            bright: '#D4AF37'
+                        },
+                        silver: {
+                            DEFAULT: '#94A3B8',
+                            light: '#E2E8F0',
+                            dark: '#64748B'
+                        },
+                        whatsapp: {
+                            DEFAULT: '#25D366',
+                            hover: '#1EBE5D'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Cinzel', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .bg-hero-navy {
+            background-color: #0B132B;
+            background-image: radial-gradient(circle at 75% 25%, rgba(197, 160, 89, 0.12) 0%, transparent 50%),
+                              linear-gradient(180deg, #070B19 0%, #0B132B 100%);
+        }
+
+        .symbol-blue-box {
+            background: radial-gradient(circle at 50% 35%, #162447 0%, #0B132B 75%, #070B19 100%);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: #FFFFFF;
+            box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+            transition: all 0.2s ease-in-out;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1EBE5D;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #D4AF37 0%, #AA7C11 100%);
+            color: #070B19;
+            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.25);
+            transition: all 0.2s ease-in-out;
+        }
+
+        .btn-gold:hover {
+            background: linear-gradient(135deg, #E5C558 0%, #C5A059 100%);
+            transform: translateY(-2px);
+        }
+
+        .card-clean {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            box-shadow: 0 10px 30px rgba(11, 19, 43, 0.05);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+
+        .card-clean:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px rgba(11, 19, 43, 0.09);
+            border-color: rgba(197, 160, 89, 0.55);
+        }
+
+        .card-featured {
+            background: #FFFFFF;
+            border: 2px solid #C5A059;
+            box-shadow: 0 16px 40px rgba(197, 160, 89, 0.16);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .card-featured:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 22px 45px rgba(197, 160, 89, 0.24);
+        }
+    </style>
+</head>
+<body class="font-sans bg-white text-slate-800 antialiased selection:bg-gold selection:text-navy-950 overflow-x-hidden">
+
+    <!-- Definição Vetorial do Símbolo da Celericont -->
+    <svg style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true">
+        <defs>
+            <g id="celericont-symbol-group">
+                <rect x="0" y="0" width="200" height="200" fill="#0B132B"/>
+                <circle cx="100" cy="100" r="92" fill="#13203E"/>
+                <path d="M 148 42 A 80 80 0 1 0 148 158" fill="none" stroke="#C0C0C0" stroke-width="18" stroke-linecap="round"/>
+                <path d="M 132 62 A 55 55 0 1 0 132 138" fill="none" stroke="#D4AF37" stroke-width="14" stroke-linecap="round"/>
+                <polyline points="72,118 90,102 108,120 138,76" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                <polygon points="138,76 122,79 130,95" fill="#FFFFFF"/>
+            </g>
+        </defs>
+    </svg>
+
+    <!-- 1. Cabeçalho Fixo (Identidade Azul-Marinho e Dourado) -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-navy-950/95 backdrop-blur-md border-b border-gold/25 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logotipo Esquerdo -->
+                <a href="index.html" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center shrink-0 rounded-full overflow-hidden border border-gold/40 symbol-blue-box">
+                        <img
+                            src="Logo .png"
+                            alt="Símbolo Celericont"
+                            data-fb-idx="0"
+                            class="w-full h-full object-cover bg-navy-900 transform group-hover:scale-105 transition-transform duration-300"
+                            onerror="var fallbacks=['Logo 1.jpg','Logo1.jpg','logo 1.jpg','logo1.jpg','Logo 1.png'];var idx=parseInt(this.dataset.fbIdx||'0',10);if(idx<fallbacks.length){this.dataset.fbIdx=String(idx+1);this.src=fallbacks[idx];}else{this.style.display='none';if(this.nextElementSibling){this.nextElementSibling.classList.remove('hidden');}}"
+                        >
+                        <svg viewBox="0 0 200 200" class="hidden w-full h-full bg-navy-900 transform group-hover:scale-105 transition-transform duration-300">
+                            <use href="#celericont-symbol-group" width="200" height="200"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xl sm:text-2xl font-serif font-extrabold tracking-wider text-slate-100 uppercase group-hover:text-gold transition-colors">CELERICONT</span>
+                        <span class="text-[8px] sm:text-[9px] uppercase tracking-[0.25em] text-gold font-semibold -mt-1">Contabilidade & Consultoria</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-slate-300">
+                    <a href="index.html#inicio" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Início</a>
+                    <a href="index.html#sobre" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Sobre Nós</a>
+                    <a href="index.html#servicos" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Serviços</a>
+                    <a href="certificado.html" class="text-gold font-semibold border-b-2 border-gold pb-1 transition-all">Certificado Digital</a>
+                    <a href="index.html#simulador" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Simulador</a>
+                    <a href="videos.html" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Vídeos & Aulas</a>
+                    <a href="blog.html" class="hover:text-gold border-b-2 border-transparent pb-1 transition-all">Blog</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden lg:flex items-center">
+                    <a href="https://wa.me/5512992000293?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Celericont%20e%20gostaria%20de%20emitir%20um%20Certificado%20Digital." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider btn-gold">
+                        <i class="fa-brands fa-whatsapp text-base mr-2"></i>
+                        (12) 99200-0293
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="flex lg:hidden">
+                    <button id="mobile-menu-btn" type="button" class="text-slate-300 hover:text-gold p-2 rounded-lg focus:outline-none" aria-label="Abrir Menu">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-950 border-b border-gold/20 px-4 pt-2 pb-6 space-y-2 shadow-2xl">
+            <a href="index.html#inicio" class="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:text-gold hover:bg-navy-900">Início</a>
+            <a href="index.html#sobre" class="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:text-gold hover:bg-navy-900">Sobre Nós</a>
+            <a href="index.html#servicos" class="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:text-gold hover:bg-navy-900">Serviços</a>
+            <a href="certificado.html" class="block px-3 py-2 rounded-md text-base font-bold text-gold bg-navy-900">Certificado Digital</a>
+            <a href="index.html#simulador" class="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:text-gold hover:bg-navy-900">Simulador Tributário</a>
+            <a href="videos.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:text-gold hover:bg-navy-900">Vídeos & Aulas</a>
+            <a href="blog.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:text-gold hover:bg-navy-900">Blog & Dicas</a>
+            <div class="pt-3">
+                <a href="https://wa.me/5512992000293?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Celericont%20e%20gostaria%20de%20emitir%20um%20Certificado%20Digital." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full flex items-center justify-center px-5 py-3 rounded-xl text-sm font-bold uppercase btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp text-lg mr-2"></i>
+                    Solicitar pelo WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Dobra Principal (Hero Section) -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-24 bg-hero-navy text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl mx-auto text-center space-y-6">
+                <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-gold/15 border border-gold/40 text-gold-light text-xs font-semibold uppercase tracking-widest">
+                    <i class="fa-solid fa-shield-halved text-gold"></i>
+                    <span>Emissão 100% Online • Padrão ICP-Brasil</span>
+                </div>
+
+                <h1 class="text-3xl sm:text-5xl font-serif font-bold leading-tight text-white">
+                    Emita seu Certificado Digital sem sair de casa, com o suporte técnico da <span class="text-gold-bright">Celericont</span>.
+                </h1>
+
+                <p class="text-base sm:text-lg text-slate-300 font-light leading-relaxed max-w-2xl mx-auto">
+                    Agilidade na emissão de <strong class="text-white font-semibold">e-CPF</strong> e <strong class="text-white font-semibold">e-CNPJ</strong> por videoconferência em menos de 5 minutos. Segurança jurídica para assinar contratos, emitir notas fiscais e cumprir obrigações fiscais.
+                </p>
+
+                <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="https://wa.me/5512992000293?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Celericont%20e%20gostaria%20de%20emitir%20um%20Certificado%20Digital." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-xl text-sm font-bold uppercase tracking-wider btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp text-xl mr-3"></i>
+                        Solicitar Emissão pelo WhatsApp
+                    </a>
+                    <a href="#modelos" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-4 rounded-xl text-sm font-semibold text-slate-200 border border-slate-600 hover:border-gold hover:text-gold transition-colors">
+                        Ver Modelos e Valores
+                    </a>
+                </div>
+
+                <p class="text-xs text-slate-400 pt-2">
+                    <i class="fa-solid fa-check text-gold mr-1.5"></i> Atendimento humano rápido • Tecnologia credenciada <strong class="text-slate-300">Soluti</strong> e <strong class="text-slate-300">Serpro</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Bloco de Modelos e Preços (Fundo Branco Puro) -->
+    <section id="modelos" class="py-20 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Tabela Oficial</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-navy-900">
+                    Escolha o modelo ideal para sua necessidade
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Valores transparentes e orientação contábil inclusa para você não comprar o certificado errado.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                
+                <!-- Card 1: e-CNPJ A1 (Destaque) -->
+                <div class="card-featured rounded-2xl p-8 flex flex-col justify-between relative">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-navy-900 text-gold-bright text-[11px] font-bold uppercase tracking-widest px-4 py-1 rounded-full border border-gold">
+                        Mais Vendido • Empresas
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-4 mt-2">
+                            <span class="px-3 py-1 rounded-md bg-amber-50 text-gold-dark text-xs font-bold uppercase">Arquivo Digital</span>
+                            <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-calendar mr-1"></i> Validade: 1 ano</span>
+                        </div>
+
+                        <h3 class="text-2xl font-serif font-bold text-navy-900">e-CNPJ A1</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Arquivo digital instalado diretamente no computador ou sistema emissor ERP.
+                        </p>
+
+                        <div class="my-6 py-4 border-y border-slate-100">
+                            <span class="text-xs text-slate-500 block">Investimento único</span>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-sm font-semibold text-navy-900">R$</span>
+                                <span class="text-4xl font-extrabold text-navy-900">149,00</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold-dark mt-1"></i>
+                                <span><strong>Indicado para:</strong> Emissão de NF-e, acesso ao e-CAC, eSocial e envio de declarações fiscais.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold-dark mt-1"></i>
+                                <span><strong>Vantagem:</strong> Pode ser instalado em mais de um computador e não depende de token físico.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-gold-dark mt-1"></i>
+                                <span>Validação rápida por videoconferência.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://wa.me/5512992000293?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Celericont%20e%20quero%20emitir%20um%20e-CNPJ%20A1%20(R%24%20149%2C00)." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp text-base mr-2"></i>
+                        Pedir e-CNPJ A1 no WhatsApp
+                    </a>
+                </div>
+
+                <!-- Card 2: e-CPF A1 -->
+                <div class="card-clean rounded-2xl p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4 mt-2">
+                            <span class="px-3 py-1 rounded-md bg-slate-100 text-navy-900 text-xs font-bold uppercase">Pessoa Física</span>
+                            <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-calendar mr-1"></i> Validade: 1 ano</span>
+                        </div>
+
+                        <h3 class="text-2xl font-serif font-bold text-navy-900">e-CPF A1</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Identidade digital para pessoas físicas, sócios de empresas e profissionais liberais.
+                        </p>
+
+                        <div class="my-6 py-4 border-y border-slate-100">
+                            <span class="text-xs text-slate-500 block">Investimento único</span>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-sm font-semibold text-navy-900">R$</span>
+                                <span class="text-4xl font-extrabold text-navy-900">129,00</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-navy-900 mt-1"></i>
+                                <span><strong>Indicado para:</strong> Assinatura digital de contratos, procurações eletrônicas, IRPF e Gov.br.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-navy-900 mt-1"></i>
+                                <span><strong>Vantagem:</strong> Praticidade total para assinaturas rápidas pelo computador sem leitora.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-navy-900 mt-1"></i>
+                                <span>Liberação no mesmo dia útil após aprovação.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://wa.me/5512992000293?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Celericont%20e%20quero%20emitir%20um%20e-CPF%20A1%20(R%24%20129%2C00)." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp text-base mr-2"></i>
+                        Pedir e-CPF A1 no WhatsApp
+                    </a>
+                </div>
+
+                <!-- Card 3: Modelos A3 -->
+                <div class="card-clean rounded-2xl p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4 mt-2">
+                            <span class="px-3 py-1 rounded-md bg-slate-100 text-navy-900 text-xs font-bold uppercase">Mídia ou Nuvem</span>
+                            <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-calendar mr-1"></i> 1 a 3 anos</span>
+                        </div>
+
+                        <h3 class="text-2xl font-serif font-bold text-navy-900">Modelos A3</h3>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Certificado armazenado em token USB, cartão criptográfico ou nuvem.
+                        </p>
+
+                        <div class="my-6 py-4 border-y border-slate-100">
+                            <span class="text-xs text-slate-500 block">Disponível para e-CPF e e-CNPJ</span>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-2xl font-extrabold text-navy-900">Sob consulta</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-navy-900 mt-1"></i>
+                                <span><strong>Indicado para:</strong> Empresas e profissionais que exigem portabilidade ou validade estendida.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-navy-900 mt-1"></i>
+                                <span><strong>Observação:</strong> Emissão por vídeo disponível para titulares com biometria já cadastrada (CNH ou Título).</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://wa.me/5512992000293?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Celericont%20e%20gostaria%20de%20consultar%20valores%20dos%20Modelos%20A3." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider border-2 border-navy-900 text-navy-900 hover:bg-navy-900 hover:text-white transition-colors">
+                        <i class="fa-brands fa-whatsapp text-base mr-2 text-whatsapp"></i>
+                        Consultar Modelos A3
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Como Funciona (Faixa Alternada Cinza Suave) -->
+    <section class="py-20 bg-slate-50 border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Passo a Passo</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-navy-900">
+                    Emissão simples, rápida e sem burocracia
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Passo 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm relative">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold font-serif font-bold flex items-center justify-center text-lg mb-4">1</div>
+                    <h3 class="font-bold text-navy-900 text-base mb-2">Atendimento no WhatsApp</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Você escolhe o certificado e nossa equipe orienta sobre a documentação básica necessária.
+                    </p>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm relative">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold font-serif font-bold flex items-center justify-center text-lg mb-4">2</div>
+                    <h3 class="font-bold text-navy-900 text-base mb-2">Pagamento Seguro</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Enviamos o link oficial ou chave Pix para pagamento rápido e emissão do seu voucher.
+                    </p>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm relative">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold font-serif font-bold flex items-center justify-center text-lg mb-4">3</div>
+                    <h3 class="font-bold text-navy-900 text-base mb-2">Vídeo em 5 Minutos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Você agenda o melhor horário e realiza a validação por videoconferência direto pelo celular ou PC.
+                    </p>
+                </div>
+
+                <!-- Passo 4 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm relative">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold font-serif font-bold flex items-center justify-center text-lg mb-4">4</div>
+                    <h3 class="font-bold text-navy-900 text-base mb-2">Certificado Liberado</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Após a aprovação, o arquivo A1 ou as instruções de instalação chegam direto no seu e-mail.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Diferencial Celericont -->
+    <section class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-navy-900 rounded-3xl p-8 sm:p-12 text-white border border-gold/40 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="space-y-4 lg:max-w-2xl">
+                    <span class="text-gold text-xs font-bold uppercase tracking-widest block">Diferencial Técnico</span>
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white leading-snug">
+                        Muito além da venda: orientação contábil na escolha certa
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Comprar o certificado errado gera retrabalho e atraso na emissão de notas fiscais. Na <strong class="text-gold">Celericont</strong>, você conta com o suporte de especialistas contábeis para garantir que o modelo escolhido atenda exatamente às exigências do seu regime tributário e do seu sistema emissor.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-2 text-xs font-medium text-slate-200">
+                        <span class="px-3 py-1.5 rounded-lg bg-navy-950 border border-gold/30"><i class="fa-solid fa-certificate text-gold mr-1.5"></i> Padrão ICP-Brasil</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-navy-950 border border-gold/30"><i class="fa-solid fa-server text-gold mr-1.5"></i> Soluti & Serpro</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-navy-950 border border-gold/30"><i class="fa-solid fa-location-dot text-gold mr-1.5"></i> São José dos Campos e Todo Brasil</span>
+                    </div>
+                </div>
+
+                <div class="shrink-0 w-full lg:w-auto">
+                    <a href="https://wa.me/5512992000293?text=Ol%C3%A1!%20Preciso%20de%20ajuda%20para%20escolher%20o%20Certificado%20Digital%20ideal%20para%20minha%20empresa." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full lg:w-auto inline-flex items-center justify-center px-7 py-4 rounded-xl text-xs font-bold uppercase tracking-wider btn-gold">
+                        <i class="fa-brands fa-whatsapp text-lg mr-2"></i>
+                        Tirar Dúvida com Contador
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Perguntas Frequentes (FAQ Interativo) -->
+    <section class="py-20 bg-slate-50 border-t border-slate-200/80">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 space-y-2">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Dúvidas Comuns</span>
+                <h2 class="text-3xl font-serif font-bold text-navy-900">Perguntas Frequentes</h2>
+            </div>
+
+            <div class="space-y-4">
+                <details class="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm" open>
+                    <summary class="flex items-center justify-between font-bold text-navy-900 cursor-pointer list-none">
+                        <span>Qual a diferença entre o certificado A1 e o A3?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark text-sm transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                        O modelo <strong>A1</strong> é um arquivo digital instalado diretamente no computador, com validade de 1 ano — ideal para automação de notas fiscais e uso em equipe. O <strong>A3</strong> fica armazenado em token, cartão ou nuvem, com validade de até 3 anos.
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                    <summary class="flex items-center justify-between font-bold text-navy-900 cursor-pointer list-none">
+                        <span>Preciso ir presencialmente a algum posto de atendimento?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark text-sm transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                        Não. Caso você possua CNH (Carteira Nacional de Habilitação) ou biometria cadastrada na Justiça Eleitoral, todo o processo de validação é feito por videoconferência pelo celular ou computador.
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                    <summary class="flex items-center justify-between font-bold text-navy-900 cursor-pointer list-none">
+                        <span>Quais documentos preciso ter em mãos para a videoconferência?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark text-sm transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                        Para <strong>e-CPF</strong>, basta um documento de identificação oficial com foto (CNH ou RG). Para <strong>e-CNPJ</strong>, além do documento do representante legal, é necessário o Contrato Social (ou Requerimento de Empresário / CCMEI) e o cartão CNPJ atualizado.
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                    <summary class="flex items-center justify-between font-bold text-navy-900 cursor-pointer list-none">
+                        <span>Em quanto tempo meu certificado fica pronto?</span>
+                        <i class="fa-solid fa-chevron-down text-gold-dark text-sm transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                        Após a confirmação do pagamento e a realização da videoconferência, a liberação costuma ocorrer em poucas horas no mesmo dia útil.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Rodapé Institucional -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-gold/25 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-slate-800">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full overflow-hidden border border-gold/40 symbol-blue-box flex items-center justify-center">
+                            <svg viewBox="0 0 200 200" class="w-full h-full">
+                                <use href="#celericont-symbol-group" width="200" height="200"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="text-xl font-serif font-extrabold tracking-wider text-white uppercase block">CELERICONT</span>
+                            <span class="text-[9px] uppercase tracking-[0.22em] text-gold font-semibold block -mt-1">Contabilidade & Consultoria</span>
+                        </div>
+                    </div>
+                    <p class="text-xs leading-relaxed text-slate-400">
+                        Contabilidade estratégica, planejamento tributário e emissão de Certificados Digitais ICP-Brasil em São José dos Campos - SP e para todo o Brasil.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-serif font-bold text-sm uppercase tracking-wider mb-4">Navegação</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="index.html#inicio" class="hover:text-gold transition-colors">Início</a></li>
+                        <li><a href="index.html#sobre" class="hover:text-gold transition-colors">Sobre a Celericont</a></li>
+                        <li><a href="index.html#servicos" class="hover:text-gold transition-colors">Serviços Contábeis</a></li>
+                        <li><a href="certificado.html" class="text-gold font-semibold">Certificado Digital</a></li>
+                        <li><a href="index.html#simulador" class="hover:text-gold transition-colors">Simulador Tributário</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-serif font-bold text-sm uppercase tracking-wider mb-4">Atendimento</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li class="flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-whatsapp text-base"></i>
+                            <a href="https://wa.me/5512992000293" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">(12) 99200-0293</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-gold"></i>
+                            <span>São José dos Campos - SP</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-globe text-gold"></i>
+                            <span>celericont.com.br</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>&copy; 2026 Celericont Contabilidade & Consultoria LTDA. Todos os direitos reservados.</p>
+                <p>Emissão de Certificados Digitais Padrão ICP-Brasil.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5512992000293?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Celericont%20e%20gostaria%20de%20emitir%20um%20Certificado%20Digital." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Falar no WhatsApp"
+       class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full btn-whatsapp flex items-center justify-center text-2xl shadow-2xl">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Script Menu Mobile -->
+    <script>
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileBtn && mobileMenu) {
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>
